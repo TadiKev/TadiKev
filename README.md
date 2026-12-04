@@ -2,11 +2,13 @@
 
 AI engineer and full-stack developer in Harare, Zimbabwe. I build AI features that work in production, mostly for agriculture, insurance and field operations.
 
-**Portfolio and CV:** [kelvin-portfolio-lac.vercel.app](https://kelvin-portfolio-lac.vercel.app) · **LinkedIn:** [kelvin-machaka](https://www.linkedin.com/in/kelvin-machaka-571248303/)
+**Open to new roles, remote or on-site.** CV and contact details are on my [portfolio](https://kelvin-portfolio-lac.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kelvin-machaka-571248303/)
 
-## Now: AI Engineer at Earthasoft (2026 – present)
+**2026 in numbers:** 1,100+ commits and 200+ pull requests across a production backend, web app and mobile app. Most of it is in private company repositories, so it doesn't show in the public repos below.
 
-I co-developed **Parcellar**, a land-intelligence platform for crop monitoring and agricultural insurance across Zimbabwe and southern Africa. That code is private, but here is what I work on:
+## Parcellar: AI Engineer at Earthasoft (2026)
+
+I co-developed **Parcellar**, a land-intelligence platform for crop monitoring and agricultural insurance across Zimbabwe and southern Africa. That code is private, but here is what I built:
 
 - **Satellite crop monitoring.** Crop growth stages from optical satellite images, radar to fill in cloudy weeks, yield estimates, and pest and disease risk.
 - **Insurer risk monitoring.** Claims, field evidence packs, damage maps, assessment and review steps, payouts and limits.
